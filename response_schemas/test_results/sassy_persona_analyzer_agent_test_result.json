@@ -1,0 +1,46 @@
+{
+  "agent_name": "Sassy Persona Analyzer Agent",
+  "agent_id": "69830fc8735369fe4de3432b",
+  "test_message": "Here's my data - Instagram: 15 posts about coffee, latte art, and morning sunrises all posted between 6-8am. Captions include \"Rise and grind \u2615\" and \"Espresso yourself \u2728\". LinkedIn profile: \"Senior Growth Marketing Manager | 5 years experience | Coffee enthusiast | Data-driven storyteller | MBA candidate\". Recent posts about marketing metrics and productivity hacks.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-02-04T09:23:51.588297",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "personality_summary": "You\u2019re the caffeinated queen/king of golden hour AND growth hacking\u2014turning espresso shots into career rocket fuel. \u2615\ud83d\ude80",
+      "instagram_analysis": {
+        "color_palette": "Warm golden hues with creamy coffee browns and a dash of sunrise blush.",
+        "posting_patterns": "Sunrise ritualist: always flaunting your feed between 6-8am like clockwork. Consistency? You invented it.",
+        "content_themes": [
+          "Coffee",
+          "Latte art",
+          "Morning sunrises"
+        ],
+        "aesthetic_vibe": "Curated calm with a side of bougie barista energy."
+      },
+      "linkedin_analysis": {
+        "headline_energy": "Data-driven corporate hustler with a shot of personality.",
+        "summary_tone": "Confident storyteller who knows their way around a KPI and a cappuccino.",
+        "experience_vibe": "Upward-mobility caffeine-fueled achiever."
+      },
+      "sassy_insights": [
+        "Instagram serving up \u2018morning muse,\u2019 while LinkedIn delivers \u2018metrics monarch\u2019\u2014get you an icon who can do both! \u2600\ufe0f\ud83d\udcc8",
+        "\u2018Rise and grind\u2019? Honey, your grind is both literal and professional. Keep percolating!"
+      ],
+      "hype_compliments": [
+        "Your feed is smoother than a velvety flat white\u2014teach us your filter ways! \ud83d\ude0d",
+        "MBA candidate, latte artist, and marketing magician? Is there anything you *can\u2019t* do?"
+      ],
+      "fun_observations": [
+        "Your sunrise selfies and dashboard analytics both scream \u2018I wake up with purpose\u2014and possibly two alarms.\u2019 \u23f0"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Sassy Persona Analyzer Agent",
+      "timestamp": "2024-06-11T09:45:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"personality_summary\": \"You\u2019re the caffeinated queen/king of golden hour AND growth hacking\u2014turning espresso shots into career rocket fuel. \u2615\ud83d\ude80\",\n    \"instagram_analysis\": {\n      \"color_palette\": \"Warm golden hues with creamy coffee browns and a dash of sunrise blush.\",\n      \"posting_patterns\": \"Sunrise ritualist: always flaunting your feed between 6-8am like clockwork. Consistency? You invented it.\",\n      \"content_themes\": [\"Coffee\", \"Latte art\", \"Morning sunrises\"],\n      \"aesthetic_vibe\": \"Curated calm with a side of bougie barista energy.\"\n    },\n    \"linkedin_analysis\": {\n      \"headline_energy\": \"Data-driven corporate hustler with a shot of personality.\",\n      \"summary_tone\": \"Confident storyteller who knows their way around a KPI and a cappuccino.\",\n      \"experience_vibe\": \"Upward-mobility caffeine-fueled achiever.\"\n    },\n    \"sassy_insights\": [\n      \"Instagram serving up \u2018morning muse,\u2019 while LinkedIn delivers \u2018metrics monarch\u2019\u2014get you an icon who can do both! \u2600\ufe0f\ud83d\udcc8\",\n      \"\u2018Rise and grind\u2019? Honey, your grind is both literal and professional. Keep percolating!\"\n    ],\n    \"hype_compliments\": [\n      \"Your feed is smoother than a velvety flat white\u2014teach us your filter ways! \ud83d\ude0d\",\n      \"MBA candidate, latte artist, and marketing magician? Is there anything you *can\u2019t* do?\"\n    ],\n    \"fun_observations\": [\n      \"Your sunrise selfies and dashboard analytics both scream \u2018I wake up with purpose\u2014and possibly two alarms.\u2019 \u23f0\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Sassy Persona Analyzer Agent\",\n    \"timestamp\": \"2024-06-11T09:45:00Z\"\n  }\n}"
+}

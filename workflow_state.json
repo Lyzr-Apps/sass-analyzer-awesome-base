@@ -1,0 +1,24 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "agent_id": "69830fc8735369fe4de3432b",
+      "name": "Sassy Persona Analyzer Agent",
+      "type": "Single",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.85,
+      "top_p": 0.95,
+      "integrations": ["Instagram", "LinkedIn"],
+      "response_schema_saved": true
+    }
+  ],
+  "workflow_structure": {
+    "type": "linear",
+    "nodes": ["user_input", "sassy_persona_analyzer", "analysis_output"],
+    "trigger": "Analyze My Vibe✨ button on Main Screen"
+  },
+  "created_at": "2026-02-04T00:00:00Z",
+  "last_updated": "2026-02-04T00:00:00Z"
+}

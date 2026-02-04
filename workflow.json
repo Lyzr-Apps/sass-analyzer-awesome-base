@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "sassy_persona_analyzer",
+      "type": "Agent",
+      "label": "Sassy Persona Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69830fc8735369fe4de3432b",
+      "position": {
+        "x": 400,
+        "y": 200
+      },
+      "config": {
+        "name": "Sassy Persona Analyzer Agent",
+        "description": "Analyzes Instagram feed aesthetics (color palettes, posting patterns, content themes) and LinkedIn profile (headline, summary, experience vibes) to generate witty, hype-worthy personality insights with sassy compliments and fun observations",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.85,
+        "top_p": 0.95,
+        "integrations": [
+          {
+            "tool_name": "instagram",
+            "tool_source": "composio",
+            "actions": ["INSTAGRAM_FETCH_USER_PROFILE", "INSTAGRAM_GET_USER_MEDIA"]
+          },
+          {
+            "tool_name": "linkedin",
+            "tool_source": "composio",
+            "actions": ["LINKEDIN_GET_USER_PROFILE"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "analysis_output",
+      "type": "Output",
+      "label": "Persona Analysis",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "sassy_persona_analyzer"
+    },
+    {
+      "source": "sassy_persona_analyzer",
+      "target": "analysis_output"
+    }
+  ],
+  "metadata": {
+    "app_name": "Sassy Persona Analyzer",
+    "description": "Analyzes Instagram and LinkedIn profiles to generate sassy personality insights",
+    "trigger_button": "Analyze My Vibe✨",
+    "created_at": "2026-02-04T00:00:00Z"
+  }
+}

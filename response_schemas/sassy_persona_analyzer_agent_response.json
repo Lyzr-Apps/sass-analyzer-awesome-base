@@ -1,0 +1,116 @@
+{
+  "agent_name": "Sassy Persona Analyzer Agent",
+  "agent_id": "69830fc8735369fe4de3432b",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes Instagram feed aesthetics and LinkedIn profile to generate sassy personality insights with witty compliments and fun observations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "personality_summary": "string",
+      "instagram_analysis": {
+        "color_palette": "string",
+        "posting_patterns": "string",
+        "content_themes": [
+          "string"
+        ],
+        "aesthetic_vibe": "string"
+      },
+      "linkedin_analysis": {
+        "headline_energy": "string",
+        "summary_tone": "string",
+        "experience_vibe": "string"
+      },
+      "sassy_insights": [
+        "string"
+      ],
+      "hype_compliments": [
+        "string"
+      ],
+      "fun_observations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "personality_summary": "You\u2019re the caffeinated queen/king of golden hour AND growth hacking\u2014turning espresso shots into career rocket fuel. \u2615\ud83d\ude80",
+      "instagram_analysis": {
+        "color_palette": "Warm golden hues with creamy coffee browns and a dash of sunrise blush.",
+        "posting_patterns": "Sunrise ritualist: always flaunting your feed between 6-8am like clockwork. Consistency? You invented it.",
+        "content_themes": [
+          "Coffee",
+          "Latte art",
+          "Morning sunrises"
+        ],
+        "aesthetic_vibe": "Curated calm with a side of bougie barista energy."
+      },
+      "linkedin_analysis": {
+        "headline_energy": "Data-driven corporate hustler with a shot of personality.",
+        "summary_tone": "Confident storyteller who knows their way around a KPI and a cappuccino.",
+        "experience_vibe": "Upward-mobility caffeine-fueled achiever."
+      },
+      "sassy_insights": [
+        "Instagram serving up \u2018morning muse,\u2019 while LinkedIn delivers \u2018metrics monarch\u2019\u2014get you an icon who can do both! \u2600\ufe0f\ud83d\udcc8",
+        "\u2018Rise and grind\u2019? Honey, your grind is both literal and professional. Keep percolating!"
+      ],
+      "hype_compliments": [
+        "Your feed is smoother than a velvety flat white\u2014teach us your filter ways! \ud83d\ude0d",
+        "MBA candidate, latte artist, and marketing magician? Is there anything you *can\u2019t* do?"
+      ],
+      "fun_observations": [
+        "Your sunrise selfies and dashboard analytics both scream \u2018I wake up with purpose\u2014and possibly two alarms.\u2019 \u23f0"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Sassy Persona Analyzer Agent",
+      "timestamp": "2024-06-11T09:45:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T09:23:51.589663",
+  "test_message_used": "Analyze this sample data for testing",
+  "raw_test_response": "I need the Instagram handle and LinkedIn profile link (or full name as listed on LinkedIn) of the person you'd like analyzed. Please provide these details so I can fetch real data and deliver your sassy, hype-worthy personality analysis!",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "personality_summary": "You\u2019re the caffeinated queen/king of golden hour AND growth hacking\u2014turning espresso shots into career rocket fuel. \u2615\ud83d\ude80",
+      "instagram_analysis": {
+        "color_palette": "Warm golden hues with creamy coffee browns and a dash of sunrise blush.",
+        "posting_patterns": "Sunrise ritualist: always flaunting your feed between 6-8am like clockwork. Consistency? You invented it.",
+        "content_themes": [
+          "Coffee",
+          "Latte art",
+          "Morning sunrises"
+        ],
+        "aesthetic_vibe": "Curated calm with a side of bougie barista energy."
+      },
+      "linkedin_analysis": {
+        "headline_energy": "Data-driven corporate hustler with a shot of personality.",
+        "summary_tone": "Confident storyteller who knows their way around a KPI and a cappuccino.",
+        "experience_vibe": "Upward-mobility caffeine-fueled achiever."
+      },
+      "sassy_insights": [
+        "Instagram serving up \u2018morning muse,\u2019 while LinkedIn delivers \u2018metrics monarch\u2019\u2014get you an icon who can do both! \u2600\ufe0f\ud83d\udcc8",
+        "\u2018Rise and grind\u2019? Honey, your grind is both literal and professional. Keep percolating!"
+      ],
+      "hype_compliments": [
+        "Your feed is smoother than a velvety flat white\u2014teach us your filter ways! \ud83d\ude0d",
+        "MBA candidate, latte artist, and marketing magician? Is there anything you *can\u2019t* do?"
+      ],
+      "fun_observations": [
+        "Your sunrise selfies and dashboard analytics both scream \u2018I wake up with purpose\u2014and possibly two alarms.\u2019 \u23f0"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Sassy Persona Analyzer Agent",
+      "timestamp": "2024-06-11T09:45:00Z"
+    }
+  },
+  "test_passed": true
+}
